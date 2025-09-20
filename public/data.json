@@ -1,0 +1,283 @@
+{
+  "personal": {
+    "name": "Deepak Kumar",
+    "title": "Software Developer",
+    "tagline": "I build things for the web",
+    "description": "Passionate Software developer Intern and creating modern web applications. I love turning complex problems into simple, beautiful designs.",
+    "email": "deepak843108@gmail.com",
+    "phone": "+91 9110018718",
+    "location": "Mohali Punjab",
+    "avatar": "/pic.png?height=200&width=200",
+    "resume": "/resume_deepak.pdf",
+    "social": {
+      "github": "https://github.com/deepakkumar0077",
+      "linkedin": "https://www.linkedin.com/in/deepak911",
+      "twitter": "https://twitter.com/johndeveloper",
+      "website": "https://johndeveloper.com"
+    }
+  },
+  "skills": {
+    "frontend": [
+      {
+        "name": "React",
+        "level": 95,
+        "icon": "⚛️"
+      },
+      {
+        "name": "JavaScript",
+        "level": 90,
+        "icon": "▲"
+      },
+      {
+        "name": "TypeScript",
+        "level": 88,
+        "icon": "📘"
+      },
+      {
+        "name": "Bootstrap",
+        "level": 92,
+        "icon": "🎨"
+      },
+      {
+        "name": "CSS3",
+        "level": 95,
+        "icon": "🟨"
+      },
+      {
+        "name": "HTML5",
+        "level": 98,
+        "icon": "🌐"
+      }
+    ],
+    "backend": [
+      {
+        "name": "PHP",
+        "level": 85,
+        "icon": "🟢"
+      },
+      {
+        "name": "Laravel",
+        "level": 80,
+        "icon": "🚀"
+      },
+      {
+        "name": "C++",
+        "level": 75,
+        "icon": "🐍"
+      },
+      {
+        "name": "PostgreSQL",
+        "level": 82,
+        "icon": "🐘"
+      },
+      {
+        "name": "MongoDB",
+        "level": 78,
+        "icon": "🍃"
+      },
+      {
+        "name": "MySql",
+        "level": 70,
+        "icon": "🔴"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Git",
+        "level": 90,
+        "icon": "📝"
+      },
+      {
+        "name": "MS Office",
+        "level": 75,
+        "icon": "🐳"
+      },
+      {
+        "name": "Postman",
+        "level": 70,
+        "icon": "☁️"
+      },
+      {
+        "name": "Vercel",
+        "level": 85,
+        "icon": "▲"
+      },
+      {
+        "name": "Figma",
+        "level": 80,
+        "icon": "🎨"
+      },
+      {
+        "name": "VS Code",
+        "level": 95,
+        "icon": "💻"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Online Grocery App",
+      "description": "Built dynamic user interfaces for menu browsing, order placement, and delivery tracking using Next.js. Integrated JWT authentication and collaborated on RESTful APIs with Node.js for secure and seamless functionality",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "https://ecommerce-demo.vercel.app",
+      "githubUrl": "https://github.com/johndeveloper/ecommerce-platform",
+      "featured": true,
+      "category": "Full Stack"
+    },
+    {
+      "id": 2,
+      "title": "Online Historical Book Store",
+      "description": "Implemented a dynamic UI for browsing books, managing carts, and completing purchases. Developed secure API endpoints for handling user profiles, orders, and book data efficiently.",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "Next.js",
+        "Redux-Toolkit",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "https://taskmanager-demo.vercel.app",
+      "githubUrl": "https://github.com/johndeveloper/task-manager",
+      "featured": true,
+      "category": "Web App"
+    },
+    {
+      "id": 3,
+      "title": "Secure365.com",
+      "description": "A responsive weather dashboard with location-based forecasts, interactive maps, and detailed weather analytics.",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "Next.js",
+        "Tailwind CSS",
+        "Redux-Toolkit",
+        "TypeScript"
+      ],
+      "liveUrl": "https://secure365.com/",
+      "githubUrl": "https://secure365-new.vercel.app/",
+      "featured": false,
+      "category": "Frontend"
+    },
+    {
+      "id": 4,
+      "title": "Pharma",
+      "description": "Built dynamic user interfaces for menu browsing, order placement, and delivery tracking using Next.js. Integrated JWT authentication and collaborated on RESTful APIs with Node.js for secure and seamless functionality",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "Vercel",
+        "Tailwind CSS"
+      ],
+      "liveUrl": "https://blog-cms-demo.vercel.app",
+      "githubUrl": "https://github.com/johndeveloper/blog-cms",
+      "featured": false,
+      "category": "Full Stack"
+    },
+    {
+      "id": 5,
+      "title": "Crypto Tracker",
+      "description": "Real-time cryptocurrency tracking application with portfolio management, price alerts, and market analysis tools.",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "Vue.js",
+        "Express.js",
+        "CoinGecko API",
+        "Chart.js",
+        "Bootstrap"
+      ],
+      "liveUrl": "https://crypto-tracker-demo.vercel.app",
+      "githubUrl": "https://github.com/johndeveloper/crypto-tracker",
+      "featured": false,
+      "category": "Web App"
+    },
+    {
+      "id": 6,
+      "title": "Recipe Finder",
+      "description": "A recipe discovery app with ingredient-based search, nutritional information, and meal planning features.",
+      "image": "/placeholder.svg?height=300&width=400",
+      "technologies": [
+        "React Native",
+        "Firebase",
+        "Spoonacular API",
+        "Redux",
+        "Styled Components"
+      ],
+      "liveUrl": "https://recipe-finder-demo.vercel.app",
+      "githubUrl": "https://github.com/johndeveloper/recipe-finder",
+      "featured": false,
+      "category": "Mobile"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "CyberSify Cloud Computing Pvt.Ltd.",
+      "position": "Frontend Developer",
+      "duration": "2024 - Present",
+      "location": "Mohali Punjab",
+      "description": "Lead development of scalable web applications using React, Node.js, and AWS. Mentored junior developers and implemented CI/CD pipelines.",
+      "achievements": [
+        "Increased application performance by 40% through optimization",
+        "Led a team of 5 developers on major product releases",
+        "Implemented microservices architecture reducing deployment time by 60%"
+      ],
+      "technologies": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Github",
+        "MySql"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Infosys Springboard",
+      "position": "Full Stack Developer Traning",
+      "duration": "2023 - 2024",
+      "location": "Remote",
+      "description": "Developed and maintained multiple client projects using modern web technologies. Collaborated with design teams to implement pixel-perfect UIs.",
+      "achievements": [
+        "Built 15+ responsive web applications from scratch",
+        "Reduced bug reports by 50% through comprehensive testing",
+        "Improved code quality by implementing ESLint and Prettier"
+      ],
+      "technologies": [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express.js"
+      ]
+    },
+    {
+      "id": 3,
+      "company": "WebAgency Pro",
+      "position": "Frontend Developer",
+      "duration": "2019 - 2020",
+      "location": "New York, NY",
+      "description": "Specialized in creating interactive user interfaces and optimizing web performance. Worked closely with UX designers to enhance user experience.",
+      "achievements": [
+        "Improved website loading speed by 35% through optimization",
+        "Converted 20+ PSD designs to responsive HTML/CSS",
+        "Implemented accessibility standards achieving WCAG 2.1 compliance"
+      ],
+      "technologies": [
+        "JavaScript",
+        "SASS",
+        "Webpack",
+        "jQuery",
+        "Bootstrap"
+      ]
+    }
+  ]
+}
